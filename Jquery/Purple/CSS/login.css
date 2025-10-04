@@ -1,0 +1,231 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(255, 246, 255);
+}
+/* REGISTRATON START */
+.maindiv{
+    width: 500px;
+    height: 90vh;
+    background-color: white;
+    margin: 35px 0px;
+    position: relative;
+    left: 33%;
+    box-shadow: 15px 15px 15px  rgb(164, 164, 164);
+}
+.logo{
+    width: 160px;
+    position: absolute;
+    left: 12%;
+    top: 8%;
+    background-color: white;
+}
+.maindiv h2,h3,h4{
+    position: absolute;
+    background-color: white;
+    color: rgb(76, 76, 76);
+    font-family: sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    top: 18%;
+    left: 12%;
+}
+.maindiv h3,h4{
+    top: 23%;
+    color: rgb(97, 97, 97);
+    font-weight: 400;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+.maindiv h4{
+    top: 29%;
+    font-weight: 600;
+    text-decoration: underline;
+}
+.namediv{
+    position: absolute;
+    top: 33%;
+    left: 12%;
+   
+}
+.fname{
+    width: 180px;
+    height: 40px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid rgb(148, 148, 148);
+    background-color: white;
+}
+.lname ,.emailtag,.selecttag{
+    width: 180px;
+    height: 40px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid rgb(148, 148, 148);
+    background-color: white;
+}
+.emailtag,.selecttag{
+    position: absolute;
+    top: 43%;
+    left: 12%;
+    width: 370px;
+    text-align: left;
+    padding-left: 20px;
+}
+.selecttag{
+    top: 52%;
+}
+.passdiv{
+    position: absolute;
+    top: 65%;
+    left: 12%;
+}
+h5{
+    font-size: 15px;
+    text-decoration: underline;
+    font-family: sans-serif;
+    position: absolute;
+    top: 61%;
+    left: 12%;
+    color: rgb(97, 97, 97);
+    font-weight: 600;
+    background-color: white;
+}
+.checkboxtag{
+    position: absolute;
+    left: 12%;
+    top: 75%;
+    width: 20px;
+    height: 20px;
+    accent-color: #b66dff;
+}
+.maindiv p{
+    font-size: 15px;
+    background-color: white;
+    position: absolute;
+    top: 75%;
+    left: 19%;
+    font-family: sans-serif;
+    font-weight: 400;
+    color: grey;
+}
+.submittag{
+    position: absolute;
+    bottom: 10%;
+    color: white;
+    font-size: 18px;
+    border: none;
+    left: 12%;
+    width: 370px;
+    height: 50px;
+    background-color:#b66dff;
+    text-align: center;
+    font-family: sans-serif;
+    padding-top: 15px;
+    font-weight: 600;
+
+}
+.submittag:hover{
+    cursor: pointer;
+    background-color: #a753fa;
+}
+.maindiv a{
+   
+    background-color: transparent;
+    color: #a753fa;
+}
+.maindiv h6{
+    position: absolute;
+    background-color: white;
+    bottom: 5%;
+    left: 30%;
+    font-size: 15px;
+    font-family: sans-serif;
+    color: rgb(146, 146, 146);
+    font-weight: 400;
+
+}
+/* REGISTRATON end */
+/* loign page start */
+.emailtag2{
+    top: 30%;
+    height: 50px;
+    border-radius: 0;
+    border-color: rgb(213, 213, 213);
+}
+.selecttag2{
+    top: 41%;
+    height: 50px;
+    border-radius: 0;
+    border-color: rgb(213, 213, 213);
+    
+}
+.emailtag2:focus{
+    outline: none;
+    border-color: skyblue;
+}
+.selecttag2:focus{
+    outline: none;
+    border-color: skyblue;
+}
+.submittag2{
+    top: 55%;
+}
+.submittag2 a{
+    color: white;
+    text-decoration: none;
+}
+.Forgotpass{
+    
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    bottom: 30%;
+    left: 9%;
+    position: absolute;
+    background-color: white;
+    width: 400px;
+
+}
+.Forgotpass p{
+    top: 0;
+    left: 11%;
+    background-color: white;
+    padding-top: 3px;
+}
+.checkbox2{
+    width: 20px;
+    height: 20px;
+    left:5%;
+    position: absolute;
+    accent-color: #a753fa;
+}
+.Forgotpass a{
+    background-color: white;
+    color: black;
+}
+.facebooktag{
+    text-align: center;
+    color: white;
+    font-weight: 600;
+    font-family: sans-serif;
+    position: absolute;
+    bottom: 18%;
+    left: 12%;
+    height: 50px;
+    width: 370px;
+    background-color: #014398;
+    padding-top: 15px;
+}
+.facebooktag:hover{
+    cursor: pointer;
+    background-color: #023577;
+}
+.flogo{
+    color: white;
+    background-color: transparent;
+    padding-right: 10px;
+}
+
+/* login page end */

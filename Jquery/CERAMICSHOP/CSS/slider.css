@@ -1,0 +1,304 @@
+
+/* headline */
+h1 {
+    text-align: center;
+    font-size: 35px;
+    color: white;
+    font-family: Helvetica;
+    animation: neon 5s cubic-bezier(0.785, 0.135, 0.15, 0.86) infinite;
+    padding-top: 50px;
+    line-height: 60px;
+  }
+  
+  /*
+  You can change the timing above in the animation property now at 5s*/
+  
+  @keyframes neon {
+    0% {text-shadow: none;}
+    30% {text-shadow: 6px 6px 9px rgb(55, 55, 55), -6px -6px 9px #025048, -6px 6px 9px rgba(0,139,139,0.7), 6px -6px 9px rgba(0, 139, 139, 0.7);}
+    50% {text-shadow: 6px 6px 9px rgba(26, 120, 123, 0.882), -6px -6px 9px rgba(17, 140, 123, 0.7), -6px 6px 9px rgba(29, 169, 174, 0.7), 6px -6px 9px rgba(10, 124, 115, 0.7);}
+    80% {text-shadow: 6px 6px 9px rgba(24, 92, 114, 0.7), -6px -6px 9px rgba(4, 78, 103, 0.7), -6px 6px 9px rgba(14, 98, 125, 0.7), 6px -6px 9px rgba(5, 147, 194, 0.7);}
+    100% {text-shadow: 6px 6px 9px rgba(34, 84, 50, 0.7), -6px -6px 9px rgba(41, 159, 82, 0.7), -6px 6px 9px rgba(10, 108, 56, 0.7), 6px -6px 9px rgba(16, 132, 132, 0.7);}
+    }
+  
+
+/* swiper strat  */
+
+.swiper-container {
+    width: 600px;
+    padding-top: 50px;
+}
+  
+  .swiper-slide {
+    background-position: center;
+    background-size: cover;
+    width: 300px;
+    height: 300px;
+  }
+  .swiper-scrollbar{
+    margin-bottom: 350px;
+  }
+  .swiper-pagination{
+    margin-bottom: 350px;
+  }
+  
+  .swiper-slide:nth-child(1) {
+    background-image: url(/IMG/SLIDER1.webp)
+  }
+  
+  .swiper-slide:nth-child(2) {
+    background-image: url(/IMG/SLIDER2.webp)
+  }
+  
+  .swiper-slide:nth-child(3) {
+    background-image: url(/IMG/SLIDER3.webp)
+  }
+  
+  .swiper-slide:nth-child(4) {
+    background-image: url(/IMG/SLIDER4.webp)
+  }
+  
+  .swiper-slide:nth-child(5) {
+    background-image: url(/IMG/SLIDER5.webp)
+  }
+  
+  .swiper-slide:nth-child(6) {
+    background-image: url(/IMG/SLIDER6.webp)
+  }
+  
+  .swiper-slide:nth-child(7) {
+    background-image: url(/IMG/SLIDER7.jpg)
+  }
+  
+  .swiper-slide:nth-child(8) {
+    background-image: url(/IMG/SLIDER8.jpg)
+  }
+  
+  .swiper-slide:nth-child(9) {
+    background-image: url(/IMG/SLIDER9.webp)
+  }
+  
+  .swiper-slide:nth-child(10) {
+    background-image: url(/IMG/SLIDER10.webp)
+  }
+
+  /* counter start */
+
+
+/* Float three columns side by side */
+*{
+  box-sizing: border-box;
+
+}
+.column {
+  float: left;
+  width: 400px;
+  height: 200px;
+  padding: 10px;  
+}
+
+.row {margin: 0 0px;}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  clear: both;
+
+}
+.row{
+  padding-top: 30px;
+ 
+}
+.counter{
+  background-color: #d2dad2;
+  height: 250px;
+  width: 100%;
+  padding-left: 0%;
+}
+
+/* Responsive columns */
+@media screen and (max-width: 500px) {
+  .column {
+    margin-bottom: 10px;
+  }
+}
+
+/* Style the counter cards */
+.card {
+  box-shadow: 0 4px 8px 0px rgba(52, 229, 176, 0.2);
+  padding: 16px 0px 16px 0px;
+  text-align: center;
+  background-color: #025048;
+  color: white;
+  font-size: 20px;
+}
+.row span{
+  color: white;
+  text-decoration: none;
+
+}
+
+/* pointer start*/
+
+
+@import url('https://fonts.googleapis.com/css?family=Montserrat&display=swap');
+
+body{
+  cursor: none;
+}
+
+body, html {
+  width: 100%;
+  height: 100%;
+}
+
+section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+}
+
+h1 {
+  font-family: montserrat;
+  font-size: 40px;
+}
+
+a {
+  font-family: Montserrat;
+  position: relative;
+  text-decoration: none;
+}
+
+a:after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  display: block;
+  margin-top: 0px;
+  left: 0%;
+  background: black;
+  transition: width .3s ease;
+}
+
+a:hover:after{
+  width: 100%;
+  left: 0%;
+  background: black;
+}
+
+.cursor {
+  width: 50px;
+  height: 50px;
+  border-radius: 100%;
+  border: 1px solid rgb(29, 26, 26) ;
+  transition: all 200ms ease-out;
+  position: fixed;
+  pointer-events: none;
+  left: 0;
+  top: 0;
+  transform: translate(calc(-50% + 15px), -50%);
+}
+
+.cursor2 {
+  width: 20px;
+  height: 20px;
+  border-radius: 100%;
+  background-color: #025048;
+  opacity: 70%;
+  position: fixed;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  transition: width .3s, height .3s, opacity .3s;
+}
+
+.hover {
+  background-color: rgb(242, 238, 238);
+  opacity: 0.5;
+}
+
+.cursorinnerhover {
+  width: 50px;
+  height: 50px;
+  opacity: .5;
+}
+
+/* accordian start */
+@import url(https://fonts.googleapis.com/css?family=Roboto:400,300,500,700,900,100);
+
+
+.accordionheading{
+  text-align: center;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: #025048;
+  font-size: 30px;
+  margin: 60px 0px 20px 0px;
+
+}
+.container {
+  width: 600px;
+  margin: 0 auto;
+ }
+
+.accordion {
+border-top: 1px solid #c1c1c1;
+}
+
+.accordion dt{
+border: 1px solid #c1c1c1;
+border-top: 0px solid #c1c1c1;
+margin: 10px;
+text-decoration: none;
+padding: 10px 15px;
+display: block;
+cursor: pointer;
+overflow: hidden;
+color: #07B288;
+background:white
+    
+}
+
+.accordion dt:hover {
+  background: white;
+}
+
+.accordion dt span {
+float: left;
+font-weight: normal;
+font-size: 18px;
+font-weight: 600;
+text-decoration: none;
+
+}
+
+.accordion dt .accordion_icon {
+    float: right;
+}
+
+.accordion_icon {
+  color: #ccc;
+  margin-top: 4px;
+}
+
+.accordion dt:hover .one {color: #035a44;}
+
+.accordion dt:active {
+    background: #f1f1f1;
+}
+
+.accordion_content{
+    margin: 10px;
+    padding: 20px 20px 20px 20px;
+    font-size: 20px;
+    border-left: 1px solid #c1c1c1;
+    border-right: 1px solid #c1c1c1;
+    border-bottom: 1px solid #c1c1c1;
+}
+.aicon{
+  padding-right: 20px;
+  color: rgb(42, 42, 42);
+}
+
+

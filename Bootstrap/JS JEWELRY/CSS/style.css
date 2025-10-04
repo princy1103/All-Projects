@@ -1,0 +1,413 @@
+body {
+    box-sizing: border-box;
+    background-color: #faf6f4;
+    background-image: url(/IMG/Bodyline.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    height: fit-content;
+    background-attachment: fixed;
+}
+:root {
+    --orabge-text: #db9662;
+}
+.cambir-fontfamily{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.times-romanfont{
+    font-family: 'Times New Roman', Times, serif;
+}
+/* Header start  */
+.header{
+    position: fixed;
+    z-index: 1050;
+    top: 0;
+    width: 100%;
+    height: 85px;
+    background: transparent;
+}
+.active{
+    background: white;
+}
+.logoimg{
+    width: 150px;
+    margin-right: 440px;
+}
+.htext {
+    font-size: 12px;
+    font-family: sans-serif;
+}
+.htext:hover {
+    color: var(--orabge-text);
+}
+.htext1 {
+    color: var(--orabge-text);
+}
+.hicon1 {
+    right: 42px;
+    top:27px;
+    color: var(--orabge-text);
+    font-size: 12px;
+    color: black;
+}
+/* Hero section start */
+.herosection {
+    background-image: url(/IMG/hero-01.jpg);
+    height: 110vh;
+    background-repeat: no-repeat;
+    background-position: center right;
+    background-attachment: fixed;
+    position: relative;
+}
+.detail1 {
+    position: absolute;
+    left: 13%;
+    top: 25%;
+    width: 500px;
+}
+.hbtn {
+    width: 150px;
+    height: 50px;
+    font-family: sans-serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    background-color: transparent;
+}
+.hbtn:hover {
+    background-color: black;
+    color: white;
+}
+/* Hero section end */
+/* section 1 start */
+.sec1-main {
+    height: 700px;
+}
+.sec1-text {
+    letter-spacing: 2px;
+    font-size: 13px;
+    left: 47%;
+}
+.productdiv {
+    width: 380px;
+    height: 380px;
+    background-image: url(/IMG/SEC1-IMG1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.productdiv:hover {
+    cursor: pointer;
+    transform: scale(0.9);
+    transition: 2s;
+}
+.productdiv2 {
+    background-image: url(/IMG/SEC1-IMG2.jpg);
+    background-color: transparent;
+}
+.productdiv3 {
+    background-image: url(/IMG/SEC1-IMG3.jpg);
+}
+.product-name {
+    font-size: 14px;
+    left: 40%;
+    bottom: 10%;
+}
+.product-details {
+    left: 42%;
+    bottom: 3%;
+    font-size: 11px;
+}
+/* SECTION 2 START */
+.container {
+    width: 100%;
+    max-width: 715px;
+    margin: auto;
+}
+.sec2main {
+    margin-top: 30px;
+    height: 450px;
+}
+.ringimg {
+    width: 70px;
+    margin-left: 45%;
+}
+.sec2btn {
+    margin-left: 39%;
+}
+/* section 3 start */
+.sec3-imgdiv {
+    width: 380px;
+    height: 470px;
+    background-color: transparent;
+}
+.productdiv4 {
+    background-image: url(/IMG/SEC3-IMG1.jpg);
+}
+.productdiv4:hover {
+    border-top-left-radius: 50%;
+    border-bottom-right-radius: 50%;
+}
+.productdiv5 {
+    background-image: url(/IMG/SEC3-IMG2.jpg);
+}
+.productdiv6 {
+    background-image: url(/IMG/SEC3-IMG3.jpg);
+}
+.pname {
+    margin-top: -10px;
+}
+.pname:hover {
+    cursor: pointer;
+}
+/* SECTION 4 STRAT */
+.sec4-bgdiv {
+    width: 730px;
+    height: 640px;
+    background-image: url(/IMG/SEC4-BGIMG.jpg);
+    left: 50%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin: 100px 0px;
+}
+.sec4-div1 {
+    width: 680px;
+    height: 430px;
+    top: 17%;
+    right: 85%;
+}
+.sec4-ringimg {
+    top: -70px;
+    left: 42%;
+}
+.sec4-text1 {
+    width: 380px;
+    left: 23%;
+    top: 20%;
+}
+.sec4-line {
+    width: 80px;
+    left: 44%;
+}
+.sec4-text2 {
+    left: 20%;
+    top: 60%;
+}
+.sec4btn {
+    width: 250px;
+    right: 31%;
+    top: 75%;
+}
+/* SECTION 5 START */
+.sec5-main {
+    height: 480px;
+}
+.sec5-main hr {
+    width: 50px;
+}
+.sec5-imgdiv {
+    width: 200px;
+    height: 200px;
+    background-image: url(/IMG/SEC5-IMG.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    left: 661px;
+}
+.sec5-text1 {
+    top: 124px;
+    left: 47px;
+}
+.sec5-text2 {
+    font-family: serif;
+}
+/* SECTION 6 START */
+.sec6-div1 {
+    width: 470px;
+    height: 700px;
+    background-image: url(/IMG/SEC6-IMG1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.251);
+    background-blend-mode: multiply;
+}
+.sec6-div2 {
+    background-image: url(/IMG/SEC6-IMG2.jpg);
+}
+.sec6-div3 {
+    background-image: url(/IMG/SEC6-IMG3.jpg);
+}
+.sec6-div1 a {
+    left: 10%;
+    top: 14%;
+}
+.sec6-detail {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    left: 20%;
+    top: 33%;
+}
+.sec6-detail2 {
+    left: 10%;
+    top: 24%;
+}
+.pricetag {
+    left: 33%;
+    top: 38%;
+}
+.pricetag2 {
+    top: 29%;
+}
+/* SECTION 7 START */
+.sec7-maindiv {
+    width: 360px;
+    height: 630px;
+    margin-bottom: 50px;
+}
+.sec7-imgdiv {
+    width: 360px;
+    height: 470px;
+}
+.sec7text{
+    font-family: 'Cormorant Garamond', serif;
+}
+/* SECTION 8 */
+.sec8-maindiv {
+    width: 1250px;
+    height: 500px;
+    left: 50px;
+    margin: 170px 0px;
+}
+.sec8img {
+    width: 550px;
+    height: 650px;
+    margin-top: -75px;
+}
+.sec8-div1 {
+    width: 540px;
+    height: 500px;
+    background-color: white;
+}
+.sec8-ringimg{
+    padding-left: 150px;
+}
+.sec8btn{
+    margin-left: 152px;
+}
+/* SECTION 9 START */
+.sec9main{
+    height: 550px;
+    padding-top: 70px;
+}
+.sec9btn{
+    width: 200px;
+}
+/* FOTTER START */
+.footermain{
+    height: 430px;}
+.ficons{
+    opacity: 50%;}
+.ficons:hover{
+    cursor: pointer;
+    opacity: 100%;}
+.footerend{
+    height: 80px;
+}
+.offcanavasimg{
+    width: 16%;
+}
+.offerlogo{
+    width: 60px;
+    height: 60px;
+}
+/* --------------------------------------------ABOUT PAGE CSS-------------------------------------- */
+/* SECTION 1 START */
+.A-sec1-main{
+    padding-top: 200px;
+    height: 750px;
+}
+.ringimg1{
+    margin-left:37.5%;
+}
+.sec1bg-img{
+    width: 95%;
+    height: 580px;
+    background-image: url(/IMG/ABOUT-IMG1.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin: auto;
+}
+/* SECTION 2  START*/
+.A-sec2main{
+    width: 95%;
+    margin: auto;
+}
+.sec2-subdiv{
+    width: 50%;
+    height: 550px;
+    padding: 120px;
+}
+.sec2-subdiv h2{
+    word-spacing: 2px;
+    letter-spacing: 1px;
+    width: 450px;
+}
+.sec2-subdiv2{
+    background-image: url(/IMG/ABOUT-IMG2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.sec4bg-img{
+    height: 120vh;
+    background-image: url(/IMG/ABOUT-IMG3.jpg);
+    background-color: rgba(0, 0, 0, 0.388);
+    background-blend-mode: color;
+}
+.sec4bg-img div{
+    width: 1000px;
+    left: 10%;
+}
+/*--------------------------------------CONTACT PAGE CSS------------------------------------- */
+.C-div2-main{
+    width: 83%;
+    height: 650px;
+}
+.C-div2-first{
+    height: 500px;
+}
+.sec2-inputtag{
+    width: 230px;
+    height: 50px;
+    margin-top: -15px;
+}
+.inputdiv{
+    width: 260px;
+}
+.inputdiv2{
+    width: 500px;
+}
+.C-div2-main button{
+    width: 90px;
+    letter-spacing: 2px;
+}
+.linkdiv1{
+    width: 390px;
+    height: 350px;
+}
+.linkdiv1 i{
+    padding-left: 42%;
+}
+.linkinfo1{
+    margin-top: -15px;
+    letter-spacing: 1px;
+}
+.linkdivbtn{
+    height: 50px;
+    margin-left: 73px;
+    letter-spacing: 1px;
+}
+.modalbtn{
+    margin-top: -100px;
+    left: 690px;
+}

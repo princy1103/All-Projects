@@ -1,0 +1,270 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* header part start */
+.headermain{
+    height: 500px;
+}
+.header{
+    width: 100%;
+    height: 90px;
+    background:rgb(0, 99, 124);
+
+}
+.header:hover{
+    background :
+    linear-gradient(to right ,rgb(0, 0, 0),rgb(9, 99, 255),rgb(0, 23, 115));
+}
+.header1{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content:end;
+    gap: 30px;
+    list-style-type: none;
+    padding-top: 35px;
+    padding-right: 100px;
+}
+
+.headerinfo1{
+    color: white;
+    opacity: 100%;
+    font-size: 18px;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+}
+.headerinfo1:hover{
+    text-decoration: underline;
+    
+}
+.logo{
+    width: 300px;
+    padding: 30px 0px 30px 150px;
+}
+.logo:hover{
+    transform: scale(0.9);
+    cursor: pointer;
+}
+.firstheader{
+    width: 100%;
+    height: 90px;
+    background:rgb(0, 99, 124);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    
+}
+.firstheader:hover{
+    background :
+    linear-gradient(to right ,rgb(0, 0, 0),rgb(9, 99, 255),rgb(0, 23, 115));
+    cursor: pointer;
+    
+}
+.header2{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content:start;
+    gap: 30px;
+    list-style-type: none;
+    padding-top: 35px;
+    padding-left: 100px;
+}
+.searchlogo{
+    font-size: 30px;
+    color: white;
+    padding: 30px 70px 0px 0px;
+}
+
+/* section 1 start */
+.s1main{
+    height: 500px;
+    background-color: rgb(213, 213, 213);
+}
+h1{
+    text-align: center;
+    font-size: 40px;
+    padding-top: 50px;
+    font-weight: 400;
+    font-family: "Roboto Slab",serif;
+
+}
+.sinfo1{
+    text-align: center;
+    padding-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(97, 97, 97);
+    font-family: 500;
+}
+.s1div{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-top: 30px;
+}
+.container{
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+}
+.sinfo2{
+    font-size: 90px;
+    font-weight: 400;
+    text-align: left;
+    color: rgb(87, 7, 74);
+    
+}
+.sinfo3{
+    font-size: 30px;
+    width: 300;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+.container2{
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+}
+.sinfo4{
+    text-align: left;
+}
+.span1{
+    font-size: 20px;
+    padding-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(106, 106, 106);
+}
+.arrowright{
+    color: rgb(106, 0, 0);
+    font-size: 20;
+}
+.arrowright:hover{
+    transform: scale(1.3);
+
+}
+
+/* SECTION 2 START */
+.s2head{
+    font-size: 40px;
+    padding-top: 60px;  
+}
+.s2contain{
+    font-size: 20px;
+    padding-top: 10px;
+}
+.btn1{
+    width: 150px;
+    height: 40;
+    text-align: center;
+    background-color: rgb(87, 7, 74);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    border: 0;
+}
+.btn2{
+    width: 60;
+}
+.btn1:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.btnmain{
+    padding-top: 20px;
+}
+
+/* SECTION 3 START */
+.s3div{
+    padding: 30px 0px 70px 0px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.s3img{
+    width: 350;
+}
+.s3img3{
+    height: 350;
+}
+.s3img:hover{
+    cursor: pointer;
+    transform: scale(0.9);
+}
+.s3maindiv{
+    width: 300;
+    height: 500px;
+}
+.s3contain{
+    padding-top: 20px;
+    font-size: 15px;
+    color: rgb(112, 112, 112);
+    font-weight: 700;
+}
+.s3head{
+    padding-top: 20px;
+}
+/* section 4 start */
+.s4main{
+    margin-top: 10px;
+    color: black;
+    padding-left: 15%;
+    
+}
+.btn4{
+    background-color: black;
+    color: white;
+}
+.s4contain{
+    width: 900px;
+}
+
+/* footer part start */
+.fmain{
+    width: 100%;
+    height: 400px;
+    margin-top: 10px;
+    padding-top: 100px;
+    background-image: url(/IMG/FOOTERIMG.webp);
+    background-color: rgba(0, 0, 0, 0.319);
+    background-blend-mode:color;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    
+}
+.footer1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    
+}
+.text1{
+    color: white;
+    font-size: 25px;
+
+}
+.flogo{
+    font-size: 25px;
+    color: white;
+    padding-right : 10px;
+}
+.flogo:hover{
+    color: antiquewhite;
+}
+.ftext2{
+    width: 200px;
+    padding-top: 15px;
+    color: white;
+}
+.footer2{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 90px;
+    padding: 50px 0px 0px 235px;
+}
+.contain{
+    list-style-type:square;
+    font-size: 18px;
+    padding-top: 15px;
+}

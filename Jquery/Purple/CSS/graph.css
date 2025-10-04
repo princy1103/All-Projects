@@ -1,0 +1,177 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+/* graph 1 */
+:root {
+    --body-bg: #111;
+  }
+  .chart-container {
+    width: 580px;
+    height: 400px;
+    position: absolute;
+    right:3%;
+    top: 400px;
+    border-radius: 15px;
+    background-color: white;
+}
+  /* graph 2 */
+  :root {
+    --background: #121212;
+    --card: rgb(255, 255, 255);
+    --divider: #212121;
+    --sidebar: #181818;
+    --primary-text: black;
+    --secondary-text: #9ca3af;
+    --accent: #0275d8;
+  }
+  .chart-wrapper {
+    position: absolute;
+    top: 600px;
+    left: 26%;
+    width: 570px;
+    height: 400px;
+    transform: translate(-50%, -50%);
+    padding: 30px;
+    border-radius: 15px;
+    background: var(--card);
+    color: var(--primary-text);
+    
+h2 {
+      margin: 0;
+    }
+  }
+
+
+  /* graph merge */
+ .graphmain{
+  height: 500px;
+ }
+
+ /* calender start */
+
+.wrapper {
+  width: 470px;
+  background: #fff;
+  border-radius: 10px;
+
+}
+.wrapper header {
+  display: -webkit-box;
+  display: -webkit-box;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding: 25px 30px 10px;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #84d9d2, #07cdae);
+  border-radius: 10px 10px 0 0;
+}
+header .icons {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+header .icons span {
+  height: 40px;
+  width: 40px;
+  margin: 0 1px;
+  cursor: pointer;
+  color: #878787;
+  text-align: center;
+  font-size: 1.9rem;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  border-radius: 50%;
+}
+.icons span:last-child {
+  margin-right: -10px;
+}
+header .icons span:hover {
+  background: #f2f2f2;
+}
+header .current-date {
+  font-size: 1.45rem;
+  font-weight: 500;
+color:white;
+}
+.calendar {
+  padding: 20px;
+}
+.calendar ul {
+  padding-top: 50px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  list-style: none;
+  text-align: center;
+}
+
+.calendar li {
+  color: #333;
+  width: calc(100% / 7);
+  font-size: 1.07rem;
+}
+.calendar .weeks li {
+  font-weight: 500;
+  cursor: default;
+}
+.calendar .days li {
+  z-index: 1;
+  cursor: pointer;
+  position: relative;
+  margin-top: 30px;
+}
+.days li.inactive {
+  color: #aaa;
+}
+.days li.active {
+  color: #fff;
+}
+.days li::before {
+  position: absolute;
+  content: "";
+  left: 50%;
+  top: 50%;
+  height: 40px;
+  width: 40px;
+  z-index: -1;
+  border-radius: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+}
+.days li.active::before {
+  background: linear-gradient(90deg, #84d9d2, #07cdae);
+}
+.days li:not(.active):hover::before {
+  background: linear-gradient(90deg, #84d9d2, #07cdae);
+}
+
+/* map start */
+#map { 
+  left:25%;
+  margin-top: px;
+  width: 50%; 
+  height:350px;
+  border-radius:10px;
+  box-shadow: 5px 10px 10px grey;
+}
+.map-heading{
+  font-size: 25px;
+  font-family: sans-serif;
+  font-weight: 600;
+  color: #434343;
+  text-align: center;
+  padding: 40px;
+}

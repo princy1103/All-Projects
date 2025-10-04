@@ -1,0 +1,323 @@
+<html>
+
+<head>
+    <title>
+        Welcome to FRAIS
+    </title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/CSS/style.css">
+
+    <!-- BT Css link -->
+    <link rel="stylesheet" href="/CSS/bootstrap.min.css">
+
+    <!-- slider css -->
+    <link rel="stylesheet" href="/CSS/slider.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.8/slick-theme.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.8/slick.min.css">
+    <!--font awesome  -->
+    <link rel="icon" href="/IMG/Favicone.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!----------------Navbar start------------------->
+    <div class="nav-main text-center container-fluid pt-2 ">
+        <p>FREE SHIPPING ON ORDERS OVER $50</p>
+    </div>
+    <!----------------Navbar end------------------->
+    <!----------------Header start----------------->
+    <div class="header-main d-flex flex-wrap justify-content-between align-items-center">
+        <div>
+            <ul class="d-flex flex-wrap gap-4 ps-5">
+                <li><a href="./index.html" class="text-decoration-none text-dark">HOME</a></li>
+                <li><a href="./shoppage.html" class="text-decoration-none text-dark">SHOP</a></li>
+                <li><a href="./productdetail.html" class="text-decoration-none text-dark">PRODUCT</a></li>
+                <li><a href="" class="text-decoration-none text-dark">CONTACT</a></li>
+            </ul>
+        </div>
+        <div>
+            <button class="logo-btn fs-3 fw-bold">FRAIS</button>
+        </div>
+        <div class="d-flex flex-wrap gap-3">
+            <div>
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="search" placeholder="Search..."
+                    class="bg-transparent ps-5 search-tag border-0 border-bottom border-dark">
+            </div>
+            <div>
+                <a href="" class="text-decoration-none d-flex flex-wrap gap-2 link-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+                    <i class="fa-regular fa-user  fs-3 rounded-circle"></i>
+                    <p class="fs-5">Log in</p>
+                </a>
+                <!-- login modal start -->
+                 <!-- Modal -->
+                <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false"
+                    tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h3 class="modal-title fs-5" id="staticBackdropLabel">Login With your details!</h3>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <div class="mb-3 row">
+                                    <label for="staticEmail" class="col-sm-2 col-form-label">Username</label>
+                                    <div class="col-sm-10">
+                                      <input type="text" readonly class="w-100 col-form-label border" id="staticEmail" placeholder="Enter username">
+                                    </div>
+                                  </div>
+                                  <div class="mb-3 row">
+                                    <label for="inputPassword" class="col-sm-2 col-form-label">Password</label>
+                                    <div class="col-sm-10">
+                                      <input type="password" class="form-control" id="inputPassword">
+                                    </div>
+                                  </div>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                <button type="button" class="btn btn-primary">Login</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- login modal end -->
+            </div>
+            <div class="pe-5">
+                <a href="./productdetail.html" class="link-dark link-opacity-75-hover"><i
+                        class="fa-solid fa-gift fs-3 pe-3"></i></a>
+                <a href="./cartpage.html" class="link-dark link-opacity-75-hover"><i
+                        class="fa-solid fa-bag-shopping fs-3"></i></a>
+            </div>
+        </div>
+    </div>
+    <!----------------Header end------------------->
+    <!----------------Contact section start--------->
+    <div class="container">
+        <div class="d-flex flex-wrap align-items-center gap-5">
+            <div class="C-detaildiv1">
+                <img src="/IMG/CONTACTIMG.webp" alt="" class="w-100 h-100">
+            </div>
+            <div class="C-detaildiv2 ms-5">
+                <h2 class="display-3 ps-3 font-sarif">GET IN TOUCH</h2>
+                <div class="d-flex flex-wrap justify-content-between ms-4 mt-3">
+                    <div class="office-detail">
+                        <h4>Opening Hours</h4>
+                        <div class="pt-3">
+                            <p>Mon - Fri: 8am - 8pm</p>
+                            <p>Saturday: 9am - 7pm</p>
+                            <p>Sunday: 9am - 8pm</p>
+                        </div>
+
+                    </div>
+                    <div class="office-detail">
+                        <h4>Address</h4>
+                        <div class="pt-3">
+                            <p class="lh-base">500 Terry Francine Street San Francisco, CA 94158 123-456-7890</p>
+                        </div>
+
+                    </div>
+                </div>
+                <a href="" class="link-opacity-75-hover link-dark ms-4 fs-5">info@mysite.com</a>
+                <div class="pt-3">
+                    <a href="" class="ms-4 link-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop2">TAP HERE
+                        FOR OUR LOCATION</a>
+                    <!-- Full screen modal -->
+
+
+                    <!-- Modal -->
+                    <div class="modal fade" id="staticBackdrop2" data-bs-backdrop="static" data-bs-keyboard="false"
+                        tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+                        <div class="modal-dialog modal-fullscreen">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h1 class="modal-title fs-5" id="staticBackdropLabel">Find Location</h1>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                        aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    <h1 class="text-center">Here you are easly find our branches or stores.</h1>
+                                    <!-- map start -->
+                                    <!-- <div class="container"> -->
+
+                                        <ul class="hex-area">
+                                            <li class="hex1"></li>
+                                            <li class="hex2"></li>
+                                            <li class="hex3"></li>
+                                            <li class="hex4"></li>
+                                            <li class="hex5"></li>
+                                            <li class="hex6"></li>
+                                        </ul>
+                                        <div class="row mt-2">
+                                            <div class="col">
+                                                <input class="form-control" id="search" type="text"
+                                                    placeholder="Search..." />
+                                            </div>
+                                        </div>
+
+                                        <div class="row">
+                                            <div class="col">
+                                                <div id="map"></div>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                    <!--map end -->
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary"
+                                            data-bs-dismiss="modal">Close</button>
+                                        <button type="button" class="btn btn-primary">SELECT</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!--  -->
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="contact-form ">
+            <div class="formsub-div position-relative ">
+                <div class="position-absolute form-detail pt-5 mt-5">
+                    <h2 class="display-5 font-sarif">LET'S STAY CONNECTED</h2>
+                    <p class="fs-5 lh-base banner-tax font-sarif">If you have questions or special inquiries, you're
+                        welcome
+                        to contact me or fill out this form</p>
+
+                    <div class="d-flex mt-5">
+                        <div class="w-50">
+                            <label for="" class="pb-2 h6">FIrst name *</label>
+                            <input type="text" required
+                                class="w-100 fname-tag bg-transparent border border-opacity-50 border-dark">
+                        </div>
+                        <div class="w-50">
+                            <label for="" class="pb-2 h6">Last name *</label>
+                            <input type="text"
+                                class="w-100 fname-tag bg-transparent border border-opacity-50 border-dark" required>
+                        </div>
+                    </div>
+                    <div class="d-flex mt-3">
+                        <div class="w-50">
+                            <label for="" class="pb-2 h6">Email *</label>
+                            <input type="email"
+                                class="w-100 fname-tag bg-transparent border border-opacity-50 border-dark" required>
+                        </div>
+                        <div class="w-50">
+                            <label for="" class="pb-2 h6">Phone</label>
+                            <input type="text"
+                                class="w-100 fname-tag bg-transparent border border-opacity-50 border-dark">
+                        </div>
+                    </div>
+                    <div class="d-flex mt-3">
+                        <div class="w-100">
+                            <label for="" class="pb-2 h6">Message</label>
+                            <input type="email" required
+                                class="w-100 msg-tag bg-transparent border border-opacity-50 border-dark rounded-3">
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <button type="button" class="hero-btn mt-5">Submit</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!----------------Contact section start--------->
+
+        <!-----------------footer start------------->
+        <div class="footer-main d-flex flex-wrap justify-content-center pt-5">
+            <div class="footer-div1 ">
+                <div>
+                    <button class="logo-btn fs-3 fw-bold ">FRAIS</button>
+                </div>
+            </div>
+            <div class="footer-div2 ms-5">
+                <div class="d-flex w-100 h-50">
+                    <div class="w-100 h-100 ">
+                        <ul>
+                            <li class="banner-tax fs-3 fw-normal list-group">SHOP</li>
+                            <li class="list-group "><a href="./productdetail.html"
+                                    class="text-decoration-none text-dark text-muted">CANDLES</a></li>
+                            <li class="list-group"><a href="./productdetail.html"
+                                    class="text-decoration-none text-dark text-muted">SOAPS</a>
+                            </li>
+                            <li class="list-group"><a href="./productdetail.html"
+                                    class="text-decoration-none text-dark text-muted">SALE</a>
+                            </li>
+                            <li class="list-group"><a href="./productdetail.html"
+                                    class="text-decoration-none text-dark text-muted">DIFT
+                                    CARD</a></li>
+                        </ul>
+                    </div>
+                    <div class="w-100 h-100 ">
+                        <ul>
+                            <li class="banner-tax fs-3 fw-normal list-group">FRAIS</li>
+                            <li class="list-group "><a href="#" class="text-decoration-none text-dark text-muted">OUR
+                                    STORY</a></li>
+                            <li class="list-group"><a href="./contact.html" class="text-decoration-none text-dark text-muted">CONTACT
+                                    US</a></li>
+                            <li class="list-group"><a href="#" class="text-decoration-none text-dark text-muted">FAQ</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="d-flex w-100 h-50">
+                    <div class="w-100 h-100 ">
+                        <ul>
+                            <li class="banner-tax fs-3 fw-normal list-group">HELP</li>
+                            <li class="list-group "><a href="#" class="text-decoration-none text-dark text-muted">TERMS
+                                    &
+                                    CONDITIONS</a></li>
+                            <li class="list-group"><a href="#" class="text-decoration-none text-dark text-muted">PRIVACY
+                                    POLICY</a></li>
+                            <li class="list-group"><a href="#"
+                                    class="text-decoration-none text-dark text-muted">SHIPPING &
+                                    RETURNS</a></li>
+                        </ul>
+                    </div>
+                    <div class="w-100 h-100 ">
+                        <ul>
+                            <li class="banner-tax fs-3 fw-normal list-group">CONTACT US</li>
+                            <li class="list-group "><a href="#"
+                                    class="text-decoration-none text-dark text-muted">123-456-7890</a></li>
+                            <li class="list-group"><a href="#"
+                                    class="text-decoration-none text-dark text-muted">INFO@MYSITE.COM</a></li>
+                        </ul>
+
+                        <div class="ms-5 mt-5">
+                            <i class="fa-brands fa-facebook-f fs-5 pe-4"></i>
+                            <i class="fa-brands fa-instagram fs-5 pe-4"></i>
+                            <i class="fa-brands fa-pinterest-p fs-5"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="nav-main text-center container-fluid pt-2">
+            <p>© 2035 by Frais. Powered and secured by Wix</p>
+        </div>
+        <!-----------------Footer end------------->
+
+
+
+        <!--JS attechment--->
+        <script src="/JS/jquery-3.7.1.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.8/slick.min.js"></script>
+        <script src="/JS/events.js"></script>
+        <script src="/JS/bootstrap.bundle.min.js"></script>
+        <!-- Script and api script -->
+        <script src="script.js"></script>
+        <script
+            src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBXFAxSgXP7b5D25WEtjxkYqoWM2PjxaLg&callback=initMap&libraries=places"
+            async defer></script>
+
+        
+</body>
+
+</html>

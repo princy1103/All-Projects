@@ -1,0 +1,443 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+.selecttag::selection{
+    background-color: black;
+    color: white;
+}
+
+/* HEADER START */
+.headermain{
+    width: 100%;
+    height: 90px;
+    background-color: white;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 40px;
+}
+
+.menu1-text{
+    font-size: 13px;
+    text-decoration: none;
+    color: black;
+    font-family: sans-serif;
+    font-weight: 600;
+    padding: 10px;
+
+}
+.menu1-text::selection{
+    background-color: black;
+    color: white;
+}
+.header-icon{
+    font-size: 18px;
+    padding: 5px;
+}
+.header-menu2{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+.hlogo{
+    width: 130px;
+}
+
+/* section 1 main */
+.sec1-main{
+    width: 100%;
+    height: 770px;
+    background-image: url(/IMG/SEC1-BGIMG.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 100px;
+}
+.sec1-text1{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 2px;
+    padding: 60px 0px 20px 0px;
+}
+.sec1-text1::selection{
+    background-color: black;
+    color: white;
+}
+.sec1-text2{
+    font-size: 90px;
+    width:600px;
+    font-family:'Cormorant Garamond',serif;
+    font-weight: 400;
+    line-height: 120px;
+    color: rgb(48, 48, 48);
+}
+
+.sec1btn{
+    width: 130px;
+    height: 40px;
+    background-color: black;
+    color: white;
+    font-weight: 600;
+    margin-top: 30px;
+}
+.sec1btn:hover{
+    background-color: transparent;
+    color: black;
+    cursor: pointer;
+    transition: 1s;
+}
+
+/* SECTION 2 START */
+.section2{
+    padding: 100px 0px;
+}
+.section2-maindiv1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: end; 
+    gap: 150px;
+    padding: 0px 134px;   
+}
+.img-div1{
+    width: 530px;
+    height: 630px;
+    background-image: url(/IMG/SEC2-BGIMG1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    left: 3%;
+    
+}
+.section-img1{
+    width: 300;
+    position: absolute;
+    top: 20%;
+    left: -28%;
+}
+.sec2-textdiv{
+    width: 500;
+    height: 630;
+    text-align: right;
+  
+}
+.text3{
+    font-size: 60px;
+    font-family: 'Cormorant Garamond',serif;
+    font-weight: 400;
+    line-height: 100px;
+}
+.detail1{
+    font-size: 18px;
+    padding: 20px 0px;
+    color: rgb(99, 99, 99);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+.maindiv2{
+    justify-content: start;
+    padding: 0 100px;
+}
+.textdiv2{
+    text-align: left;
+}
+.img2{
+    left: 70%;
+}
+.img-div2{
+    left: 1.5%;
+    background-image: url(/IMG/SEC2-BGIMG2.jpg);
+}
+
+/* SECTION 3 START */
+.text4{
+    text-align: center;
+    line-height: 70px;
+}
+.text5{
+    text-align: center;
+    font-size: 55px;
+    font-weight: 400;
+}
+.cartdiv{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin: 50px 0px;
+}
+
+.s3img1{
+    width: 330px;
+    height: 330px;
+    background-image: url(/IMG/SEC3-IMG1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+
+}
+.s3img2{
+    background-image: url(/IMG/SEC3-IMG2.jpg);
+}
+.s3img3{
+    background-image: url(/IMG/SEC3-IMG3.jpg);
+}
+.salediv{
+    width: 70px;
+    height: 30px;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow:  0 4px 4px rgba(0,0,0,0.15);
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    text-align: center;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: 600;
+    padding-top: 5px;
+    color: rgb(91, 91, 91);
+}
+.salediv:hover{
+    cursor: pointer;
+}
+.s3img4{
+    background-image: url(/IMG/SEC3-IMG4.jpg);
+}
+.carttext1{
+    font-size: 15px;
+    color: rgb(89, 89, 89);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 500;
+}
+.carttext2{
+    font-size: 15px;
+    margin-top: 0;
+    color:black;
+    font-weight: 400;
+    padding-top: 10px;
+}
+.star{
+    width: 90px;
+    margin-top: 0px;
+}
+.cartprice{
+    margin-top: 0;
+    font-size: 20px;
+    color: rgb(40, 40, 40);
+}
+.cartdetail{
+    padding-top: 20px;
+}
+
+/* SECTION 4 START */
+.section4-main{
+    display: flex;
+    flex-wrap: wrap;
+   justify-content: center;
+   gap: 20px;
+    margin: 90px 0px 40px 0px;
+}
+.sec4-div1{
+    width: 650px;
+    height: 585px;
+    text-align: center;
+}
+.sec4-div2img{
+    width: 700px;
+    height: 585px;
+}
+
+.sec4-imgdiv1{
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+padding-bottom: 100px;
+}
+.sec4img1{
+    width: 315px;
+}
+.div1text{
+    font-size: 30px;
+}
+
+/* SECTION 5 START */
+.s5{
+    height: 700px;
+    width: 100%;
+}
+.section5-main{
+    width: 1370px;
+    height: 570px;
+    background-image: url(/IMG/SEC5-BGIMG.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    left: 5%;
+}
+.sec4img{
+    width: 300px;
+    position: absolute;
+    bottom: -70px;
+    left: 38%;
+}
+.sec5textdiv{
+    position: absolute;
+    left: 7%;
+    top: 14%;
+    width: 400px;
+   color: white;
+}
+.sec5text1{
+    line-height: 50px;
+}
+.sec5text2{
+    line-height: 70px;
+    font-size: 50px;
+}
+.detail2{
+    color: white;
+    line-height: 30px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+.sec5btn:hover{
+    color: white;
+    border-color: white;
+}
+
+/* SECTION 6 START */
+.s6main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 0px 150px 0px;
+
+}
+.s6img1-div{
+    width: 440px;
+    height: 450px;
+    background-image: url(/IMG/S6IMG1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    
+}
+.s6img2-div{
+    background-image: url(/IMG/S6IMG2.jpg);
+}
+.s6img3-div{
+    background-image: url(/IMG/S6IMG3.jpg);
+}
+.s6heading{
+    padding-bottom: 30px;
+}
+.s6heading::selection{
+    background-color: black;
+    color: white;
+}
+.img1div-content{
+    width: 400px;
+    height: 55px;
+    background: white;
+    opacity: 80%;
+    position: absolute;
+    bottom: 4%;
+    left: 3%;
+}
+.img1div-content:hover{
+    cursor: pointer;
+    background: white;
+    opacity: 100%;
+}
+.pro-detail1{
+    text-align: center;
+    padding: 5px 0px;
+}
+.pro-detail2{
+    text-align: center;
+    font-size: 15px;
+    font-weight: 400;
+    color: rgb(86, 86, 86);
+}
+hr { 
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-style: inset;
+    border-width: 2px;
+    width: 60px;
+  }
+  
+/* FOOTER START */
+.footer{
+    width: 100%;
+    height: 500px;
+}
+.footermain{
+    background-color: black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 90px 0px 0px 0px;
+}
+.footer-subdiv{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+.fdiv1{
+    width: 320px;
+    height: 300px;
+    
+}
+.flogo{
+    width: 130px;
+}
+.fheading{
+    color: white;
+    font-size: 25px;
+}
+.fcontaent1{
+    color: white;
+    font-size: 20px;
+    /* font-weight: 600; */
+    padding-top: 50px;
+    letter-spacing: 1px;
+}
+.fdiv2{
+    width: 290px;
+}
+.fcontaent2{
+    color: white;
+    font-size: 17px;
+    padding-top: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    list-style-type: none;
+    line-height: 25px;
+}
+.f-ankertag{
+    text-decoration: none;
+    color: white;
+}
+.copyright-sec{
+    background-color: black;
+    border-top: 1px solid rgb(78, 78, 78);
+    width: 100%;
+    height: 110px;
+    color: grey;
+    text-align: center;
+    padding-top: 50px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.copyright-sec p::selection{
+    color: white;
+}

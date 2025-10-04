@@ -1,0 +1,703 @@
+<html>
+
+<head>
+    <title>
+        Product - FRAIS
+    </title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/CSS/style.css">
+
+    <!-- BT Css link -->
+    <link rel="stylesheet" href="/CSS/bootstrap.min.css">
+
+    <!-- slider css -->
+    <link rel="stylesheet" href="/CSS/slider.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.8/slick-theme.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.8/slick.min.css">
+    <!--font awesome  -->
+    <link rel="icon" href="/IMG/Favicone.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!----------------Navbar start------------------->
+    <div class="nav-main text-center container-fluid pt-2 ">
+        <p>FREE SHIPPING ON ORDERS OVER $50</p>
+    </div>
+    <!----------------Navbar end------------------->
+    <!----------------Header start----------------->
+    <div class="header-main d-flex flex-wrap justify-content-between align-items-center border-bottom">
+        <div>
+            <ul class="d-flex flex-wrap gap-4 ps-5">
+                <li><a href="./index.html" class="text-decoration-none text-dark">HOME</a></li>
+                <li><a href="./shoppage.html" class="text-decoration-none text-dark">SHOP</a></li>
+                <li><a href="./productdetail.html" class="text-decoration-none text-dark">PRODUCT</a></li>
+                <li><a href="./contact.html" class="text-decoration-none text-dark">CONTACT</a></li>
+            </ul>
+        </div>
+        <div>
+            <button class="logo-btn fs-3 fw-bold comman-fontcolor bg-transparent">FRAIS</button>
+        </div>
+        <div class="d-flex flex-wrap gap-3">
+            <div>
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="search" placeholder="Search..."
+                    class="bg-transparent ps-5 search-tag border-0 border-bottom border-dark">
+            </div>
+            <div>
+                <a href="" class="text-decoration-none d-flex flex-wrap gap-2 link-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+                    <i class="fa-regular fa-user  fs-3 rounded-circle"></i>
+                    <p class="fs-5">Log in</p>
+                </a>
+                <!-- login modal start -->
+                 <!-- Modal -->
+                <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false"
+                    tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h3 class="modal-title fs-5" id="staticBackdropLabel">Login With your details!</h3>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <div class="mb-3 row">
+                                    <label for="staticEmail" class="col-sm-2 col-form-label">Username</label>
+                                    <div class="col-sm-10">
+                                      <input type="text" readonly class="w-100 col-form-label border" id="staticEmail" placeholder="Enter username">
+                                    </div>
+                                  </div>
+                                  <div class="mb-3 row">
+                                    <label for="inputPassword" class="col-sm-2 col-form-label">Password</label>
+                                    <div class="col-sm-10">
+                                      <input type="password" class="form-control" id="inputPassword">
+                                    </div>
+                                  </div>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                <button type="button" class="btn btn-primary">Login</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- login modal end -->
+            </div>
+            <div class="pe-5">
+                <a href="./productdetail.html" class="link-dark link-opacity-75-hover"><i
+                        class="fa-solid fa-gift fs-3 pe-3"></i></a>
+                <a href="./cartpage.html" class="link-dark link-opacity-75-hover"><i
+                        class="fa-solid fa-bag-shopping fs-3"></i></a>
+            </div>
+        </div>
+    </div>
+    <!----------------Header end------------------->
+
+    <!----------------Section 1 (slider with  products)-------------->
+    <div class="slider-divmain" id="candles-part">
+        <div class="wrapper  mt-4 bg-transparent">
+            <h2>CANDLES<h2>
+                    <!-- filter menu start-->
+                    <div class="d-flex flex-wrap align-items-center justify-content-between me-5 container">
+                        <p class="banner-tax  pt-3  fs-6">Products </p>
+
+                        <div class="dropdown  me-5">
+                            <a class="btn dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Sort By: Filter
+                            </a>
+
+                            <ul class="dropdown-menu ">
+                                <li><a class="dropdown-item" href="#">Categories</a></li>
+                                <li><a class="dropdown-item" href="#">Price (Low to High)</a></li>
+                                <li><a class="dropdown-item" href="#">Price (High to Low)</a></li>
+                                <li><a class="dropdown-item" href="#">Name A - Z</a></li>
+                                <li><a class="dropdown-item" href="#">Name Z - A</a></li>
+
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- filter menu end-->
+                    <div class="carousel mt-0">
+                        <div>
+                            <img src="/IMG/SLIDER-3.webp" class="sliderimg">
+                            <p class="text-start fs-5 fw-normal pt-4 ">Lavender</p>
+                            <p class="text-start fs-5 fw-normal"> <span
+                                    class="text-decoration-line-through fs-6">$85.00</span> $80.75</p>
+                            <button class="border-1  w-100 slidercart-btn"><a href="./cartpage.html"
+                                    class="fw-normal fs-6 link-dark link-opacity-75-hover text-decoration-none">Add to
+                                    cart</a> </button>
+                        </div>
+                        <div>
+                            <img src="/IMG/SLIDER-4.webp" class="sliderimg">
+                            <p class="text-start fs-5 fw-normal pt-4">Three Rose</p>
+                            <p class="text-start fs-5 fw-normal"> <span
+                                    class="text-decoration-line-through fs-6">$20.00</span> $19.00</p>
+                            <button class="border-1  w-100 slidercart-btn"><a href="./cartpage.html"
+                                    class="fw-normal fs-6 link-dark link-opacity-75-hover text-decoration-none">Add to
+                                    cart</a> </button>
+                        </div>
+                        <div>
+                            <img src="/IMG/SLIDER-5.webp" class="sliderimg">
+                            <p class="text-start fs-5 fw-normal pt-4">Aromatic Blend</p>
+                            <p class="text-start fs-5 fw-normal"> <span
+                                    class="text-decoration-line-through fs-6">$10.00</span> $9.50</p>
+                            <button class="border-1  w-100 slidercart-btn"><a href="./cartpage.html"
+                                    class="fw-normal fs-6 link-dark link-opacity-75-hover text-decoration-none">Add to
+                                    cart</a> </button>
+                        </div>
+                        <div>
+                            <img src="/IMG/P-SLIDER-4.webp" class="sliderimg">
+                            <p class="text-start fs-5 fw-normal pt-4">Vanilla</p>
+                            <p class="text-start fs-5 fw-normal">$130.00</p>
+                            <button class="border-1  w-100 slidercart-btn"><a href="./cartpage.html"
+                                    class="fw-normal fs-6 link-dark link-opacity-75-hover text-decoration-none">Add to
+                                    cart</a> </button>
+                        </div>
+                        <div>
+                            <img src="/IMG/P-SLIDER-5.webp" class="sliderimg">
+                            <p class="text-start fs-5 fw-normal pt-4">Orange & Bergamot</p>
+                            <p class="text-start fs-5 fw-normal">$85.00</p>
+                            <button class="border-1  w-100 slidercart-btn"><a href="./cartpage.html"
+                                    class="fw-normal fs-6 link-dark link-opacity-75-hover text-decoration-none">Add to
+                                    cart</a> </button>
+                        </div>
+                        <div>
+                            <img src="/IMG/SLIDER-6.webp" class="sliderimg">
+                            <p class="text-start fs-5 fw-normal pt-4">Organic Beeswax</p>
+                            <p class="text-start fs-5 fw-normal"> <span
+                                    class="text-decoration-line-through fs-6">$7.50</span> $7.13</p>
+                            <button class="border-1  w-100 slidercart-btn"><a href="./cartpage.html"
+                                    class="fw-normal fs-6 link-dark link-opacity-75-hover text-decoration-none">Add to
+                                    cart</a> </button>
+                        </div>
+                        <div>
+                            <img src="/IMG/SLIDER-7.webp" class="sliderimg">
+                            <p class="text-start fs-5 fw-normal pt-4">Star Anise & Lily</p>
+                            <p class="text-start fs-5 fw-normal"> <span
+                                    class="text-decoration-line-through fs-6">$40.00</span> $38.00</p>
+                            <button class="border-1  w-100 slidercart-btn"><a href="./cartpage.html"
+                                    class="fw-normal fs-6 link-dark link-opacity-75-hover text-decoration-none">Add to
+                                    cart</a> </button>
+                        </div>
+                        <div>
+                            <img src="/IMG/P-SLIDER-8.webp" class="sliderimg">
+                            <p class="text-start fs-5 fw-normal pt-4">Milk & Honey</p>
+                            <p class="text-start fs-5 fw-normal"> $25.00</p>
+                            <button class="border-1  w-100 slidercart-btn"><a href="./cartpage.html"
+                                    class="fw-normal fs-6 link-dark link-opacity-75-hover text-decoration-none">Add to
+                                    cart</a> </button>
+                        </div>
+
+                        <div>
+                            <img src="/IMG/SLIDER-8.webpe.webp" class="sliderimg">
+                            <p class="text-start fs-5 fw-normal pt-4">Coco & Sandelwoo</p>
+                            <p class="text-start fs-5 fw-normal"> <span
+                                    class="text-decoration-line-through fs-6">$15.00</span> $14.25</p>
+                            <button class="border-1  w-100 slidercart-btn"><a href="./cartpage.html"
+                                    class="fw-normal fs-6 link-dark link-opacity-75-hover text-decoration-none">Add to
+                                    cart</a> </button>
+                        </div>
+                    </div>
+        </div>
+    </div>
+    <!----------------Section 1 (slider with  products)-------------->
+    <!-----------------SECTION 2 SALE PART START------------------->
+    <div class="salediv-main container d-flex flex-wrap justify-content-center" id="sale-part">
+        <!-- counter -->
+        <main class="counter-main">
+            <div id="countdown">
+                <div class="countdown__container">
+                    <div class="countdown__el">
+                        <div class="countdown__time flip" id="days">
+                            <span class="count curr top">00</span>
+                            <span class="count next top">00</span>
+                            <span class="count curr bottom">00</span>
+                            <span class="count next bottom">00</span>
+                        </div>
+                        <span class="countdown__label">Days</span>
+                    </div>
+                    <div class="countdown__el">
+                        <div class="countdown__time flip" id="hours">
+                            <span class="count curr top">00</span>
+                            <span class="count next top">00</span>
+                            <span class="count curr bottom">00</span>
+                            <span class="count next bottom">00</span>
+                        </div>
+                        <span class="countdown__label">Hourse</span>
+                    </div>
+                    <div class="countdown__el">
+                        <div class="countdown__time flip" id="mins">
+                            <span class="count curr top">00</span>
+                            <span class="count next top">00</span>
+                            <span class="count curr bottom">00</span>
+                            <span class="count next bottom">00</span>
+                        </div>
+                        <span class="countdown__label">Minutes</span>
+                    </div>
+                    <div class="countdown__el">
+                        <div class="countdown__time flip" id="seconds">
+                            <span class="count curr top">00</span>
+                            <span class="count next top">00</span>
+                            <span class="count curr bottom">00</span>
+                            <span class="count next bottom">00</span>
+                        </div>
+                        <span class="countdown__label">Seconds</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <!-- counter -->
+        <div class="salediv1 mt-5 position-relative">
+            <img src="/IMG/SALEBANNER.png" alt="" class="saleimg position-absolute">
+            <p class="position-absolute font-sarif fs-2 fst-italic fw-bold sale-text">Up to 50% off</p>
+            <p class="text-center font-sarif  position-absolute sale-text2 banner-tax">This exclusiv offers and gift
+                voucher is available for limited time period. <span class="fs-3 fw-bold fst-italic">HURRY UP!!</span>
+            </p>
+            <button class="hero-btn mt-5 fs-6 position-absolute bottom-0 sale-btn">SHOP NOW</button>
+        </div>
+    </div>
+    <!-----------------SECTION 2 SALE PART START------------------->
+    <!-----------------SECTION 3 (slider with  products)-------------->
+    <div class="slider-divmain" id="soap-part">
+        <div class="wrapper  mt-4 bg-transparent">
+            <h2>SOAPS<h2>
+                    <!-- filter menu start-->
+                    <div class="d-flex flex-wrap align-items-center justify-content-between me-5 container">
+                        <p class="banner-tax  pt-3  fs-6">Products </p>
+
+                        <div class="dropdown  me-5">
+                            <a class="btn dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Sort By: Filter
+                            </a>
+
+                            <ul class="dropdown-menu ">
+                                <li><a class="dropdown-item" href="#">Categories</a></li>
+                                <li><a class="dropdown-item" href="#">Price (Low to High)</a></li>
+                                <li><a class="dropdown-item" href="#">Price (High to Low)</a></li>
+                                <li><a class="dropdown-item" href="#">Name A - Z</a></li>
+                                <li><a class="dropdown-item" href="#">Name Z - A</a></li>
+
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- filter menu end-->
+                    <div class="carousel mt-0">
+                        <div>
+                            <img src="/IMG/SLIDER-1.webp" class="sliderimg">
+                            <p class="text-start fs-5 fw-normal pt-4 ">Pearl Powder</p>
+                            <p class="text-start fs-5 fw-normal"> $85.00</p>
+                            <button class="border-1  w-100 slidercart-btn"><a href="./cartpage.html"
+                                    class="fw-normal fs-6 link-dark link-opacity-75-hover text-decoration-none">Add to
+                                    cart</a> </button>
+                        </div>
+                        <div>
+                            <img src="/IMG/P-SOAP-SLIDER-2.webp" class="sliderimg">
+                            <p class="text-start fs-5 fw-normal pt-4">Coconut Milk</p>
+                            <p class="text-start fs-5 fw-normal"> $85.00</p>
+                            <button class="border-1  w-100 slidercart-btn"><a href="./cartpage.html"
+                                    class="fw-normal fs-6 link-dark link-opacity-75-hover text-decoration-none">Add to
+                                    cart</a> </button>
+                        </div>
+                        <div>
+                            <img src="/IMG/SLIDER-2.webp" class="sliderimg">
+                            <p class="text-start fs-5 fw-normal pt-4">Green Clay</p>
+                            <p class="text-start fs-5 fw-normal"> $50.00</p>
+                            <button class="border-1  w-100 slidercart-btn"><a href="./cartpage.html"
+                                    class="fw-normal fs-6 link-dark link-opacity-75-hover text-decoration-none">Add to
+                                    cart</a> </button>
+                        </div>
+                        <div>
+                            <img src="/IMG/IMG9.webp" class="sliderimg">
+                            <p class="text-start fs-5 fw-normal pt-4">Pink Anemore</p>
+                            <p class="text-start fs-5 fw-normal">$30.00</p>
+                            <button class="border-1  w-100 slidercart-btn"><a href="./cartpage.html"
+                                    class="fw-normal fs-6 link-dark link-opacity-75-hover text-decoration-none">Add to
+                                    cart</a> </button>
+                        </div>
+                        <div>
+                            <img src="/IMG/IMG10.webp" class="sliderimg">
+                            <p class="text-start fs-5 fw-normal pt-4">Honey</p>
+                            <p class="text-start fs-5 fw-normal">$85.00</p>
+                            <button class="border-1  w-100 slidercart-btn"><a href="./cartpage.html"
+                                    class="fw-normal fs-6 link-dark link-opacity-75-hover text-decoration-none">Add to
+                                    cart</a> </button>
+                        </div>
+                        <div>
+                            <img src="/IMG/P-SOAP-SLIDER-6.webp" class="sliderimg">
+                            <p class="text-start fs-5 fw-normal pt-4">Tar</p>
+                            <p class="text-start fs-5 fw-normal"> <span
+                                    class="text-decoration-line-through fs-6">$80.50</span> $80.00</p>
+                            <button class="border-1  w-100 slidercart-btn"><a href="./cartpage.html"
+                                    class="fw-normal fs-6 link-dark link-opacity-75-hover text-decoration-none">Add to
+                                    cart</a> </button>
+                        </div>
+
+                        <div>
+                            <img src="/IMG/P-SOAP-SLIDER-7.webp" class="sliderimg">
+                            <p class="text-start fs-5 fw-normal pt-4">Laurel</p>
+                            <p class="text-start fs-5 fw-normal"> <span
+                                    class="text-decoration-line-through fs-6">$40.00</span> $38.00</p>
+                            <button class="border-1  w-100 slidercart-btn"><a href="./cartpage.html"
+                                    class="fw-normal fs-6 link-dark link-opacity-75-hover text-decoration-none">Add to
+                                    cart</a> </button>
+                        </div>
+
+                        <div>
+                            <img src="/IMG/P-SOAP-SLIDER-8.webp" class="sliderimg">
+                            <p class="text-start fs-5 fw-normal pt-4">Bitter Almond</p>
+                            <p class="text-start fs-5 fw-normal"> $25.00</p>
+                            <button class="border-1  w-100 slidercart-btn"><a href="./cartpage.html"
+                                    class="fw-normal fs-6 link-dark link-opacity-75-hover text-decoration-none">Add to
+                                    cart</a> </button>>
+                        </div>
+
+                        <div>
+                            <img src="/IMG/P-SOAP-SLIDER-9.webp" class="sliderimg">
+                            <p class="text-start fs-5 fw-normal pt-4">Jasmine</p>
+                            <p class="text-start fs-5 fw-normal"> <span
+                                    class="text-decoration-line-through fs-6">$85.50</span> $85.00</p>
+                            <button class="border-1  w-100 slidercart-btn"><a href="./cartpage.html"
+                                    class="fw-normal fs-6 link-dark link-opacity-75-hover text-decoration-none">Add to
+                                    cart</a> </button>
+                        </div>
+                    </div>
+        </div>
+    </div>
+    <!-----------------SECTION 3 (slider with  products)-------------->
+    <!---==============================pagination======================--->
+<div class="text-center my-5">
+    <h2>Our Customers Reviews</h2>
+    <div class="physicianList">
+        <input type='hidden' id='current_page' />
+        <input type='hidden' id='show_per_page' />
+        <ul id="pagingBox">
+            <li>
+                <div class="physicianBox">
+                    <div class="physicianPic">
+                        <img src="https://image.ibb.co/gE7cc5/user_4.jpg" alt="user_4">
+                    </div>
+
+                    <div class="physicianInfo">
+                        <div class="info">
+                            <h6><strong>Emily</strong></h6>
+                            <p class="text-info fs-5">Review for Candles</p>
+                            <p>5+ Ratting</p>
+                        </div>
+
+                    </div>
+
+                    <div class="physicianBio">
+                    </div>
+                </div>
+            </li>
+
+            <li>
+                <div class="physicianBox">
+                    <div class="physicianPic">
+                        <img src="https://image.ibb.co/czhXAQ/user_1.jpg" alt="user_1">
+                    </div>
+
+                    <div class="physicianInfo">
+                        <div class="info">
+                            <h6><strong>Abram</strong></h6>
+                            <p class="text-info fs-5">Review for Soaps</p>
+                            <p>4+ Ratting</p>
+                        </div>
+
+                    </div>
+
+                    <div class="physicianBio"></div>
+                </div>
+            </li>
+            <li>
+                <div class="physicianBox">
+                    <div class="physicianPic">
+                        <img src="/IMG/CUSTOMER-3.jpg" alt="user_4">
+                    </div>
+
+                    <div class="physicianInfo">
+                        <div class="info">
+                            <h6><strong>John</strong></h6>
+                            <p class="text-info fs-5">Review for Soaps</p>
+                            <p>4+ Ratting</p>
+                        </div>
+
+                    </div>
+
+                    <div class="physicianBio">
+                    </div>
+                </div>
+            </li>
+
+            <li>
+                <div class="physicianBox">
+                    <div class="physicianPic">
+                        <img src="/IMG/CUSTOMER-4.jpeg" alt="user_1" >
+                    </div>
+
+                    <div class="physicianInfo">
+                        <div class="info">
+                            <h6><strong>Suedo</strong></h6>
+                            <p class="text-info fs-5">Review for Candles</p>
+                            <p>5+ Ratting</p>
+                        </div>
+
+                    </div>
+
+                    <div class="physicianBio">
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="physicianBox">
+                    <div class="physicianPic">
+                        <img src="https://image.ibb.co/hnYLh5/team_member01.jpg" alt="team_member01" >
+                    </div>
+
+                    <div class="physicianInfo">
+                        <div class="info">
+                            <h6><strong>Lily</strong></h6>
+                            <p class="text-info fs-5">Review for Soaps</p>
+                            <p>4+ Ratting</p>
+                        </div>
+
+                    </div>
+
+                    <div class="physicianBio">
+                    </div>
+                </div>
+            </li>
+
+            <li>
+                <div class="physicianBox">
+                    <div class="physicianPic">
+                        <img src="https://image.ibb.co/czhXAQ/user_1.jpg" alt="user_1" >
+                    </div>
+
+                    <div class="physicianInfo">
+                        <div class="info">
+                            <h6><strong>Rocky</strong></h6>
+                            <p class="text-info fs-5">Review for Soaps</p>
+                            <p>5+ Ratting</p>
+                        </div>
+
+                    </div>
+
+                    <div class="physicianBio">
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="physicianBox">
+                    <div class="physicianPic">
+                        <img src="https://image.ibb.co/gE7cc5/user_4.jpg" alt="user_4" >
+                    </div>
+
+                    <div class="physicianInfo">
+                        <div class="info">
+                            <h6><strong>Amelia</strong></h6>
+                            <p class="text-info fs-5">Review for Candles</p>
+                            <p>4+ Ratting</p>
+                        </div>
+
+                    </div>
+
+                    <div class="physicianBio">
+                    </div>
+                </div>
+            </li>
+
+            <li>
+                <div class="physicianBox">
+                    <div class="physicianPic">
+                        <img src="https://preview.ibb.co/c90NvQ/team_corporate_3.jpg" alt="team_corporate_3">
+                    </div>
+
+                    <div class="physicianInfo">
+                        <div class="info">
+                            <h6><strong>James</strong></h6>
+                            <p class="text-info fs-5">Review for Candles</p>
+                            <p>3+ Ratting</p>
+                        </div>
+
+                    </div>
+
+                    <div class="physicianBio">
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="physicianBox">
+                    <div class="physicianPic">
+                        <img src="https://preview.ibb.co/gnbvFQ/team_corporate_4.jpg" alt="team_corporate_4">
+                    </div>
+
+                    <div class="physicianInfo">
+                        <div class="info">
+                            <h6><strong>Evelyn</strong></h6>
+                            <p class="text-info fs-5">Review for Soaps</p>
+                            <p>4+ Ratting</p>
+                        </div>
+
+                    </div>
+
+                    <div class="physicianBio">
+                    </div>
+                </div>
+            </li>
+
+            <li>
+                <div class="physicianBox">
+                    <div class="physicianPic">
+                        <img src="/IMG/CUSTOMER-10.jpg" alt="user_1" >
+                    </div>
+
+                    <div class="physicianInfo">
+                        <div class="info">
+                            <h6><strong>Daniel</strong></h6>
+                            <p class="text-info fs-5">Review for Soaps</p>
+                            <p>5+ Ratting</p>
+                        </div>
+
+                    </div>
+
+                    <div class="physicianBio">
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="physicianBox">
+                    <div class="physicianPic">
+                        <img src="/IMG/CUSTOMER-11.jpg" alt="user_4" >
+                    </div>
+
+                    <div class="physicianInfo">
+                        <div class="info">
+                            <h6><strong>Ava</strong></h6>
+                            <p class="text-info fs-5">Review for Candles</p>
+                            <p>4+ Ratting</p>
+                        </div>
+
+                    </div>
+
+                    <div class="physicianBio">
+                    </div>
+                </div>
+            </li>
+
+            <li>
+                <div class="physicianBox">
+                    <div class="physicianPic">
+                        <img src="/IMG/CUSTOMER-12.jpg" alt="user_1">
+                    </div>
+                    <div class="physicianInfo">
+                        <div class="info">
+                            <h6><strong>Ezra</strong></h6>
+                            <p class="text-info fs-5">Review for Soaps</p>
+                            <p>4+ Ratting</p>
+                        </div>
+
+                    </div>
+                    <div class="physicianBio">
+                    </div>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+    <div id='page_navigation'></div>
+</div>
+  
+
+    <!---==============================pagination======================--->
+
+    <!-----------------footer start------------->
+    <div class="footer-main d-flex flex-wrap justify-content-center pt-5 mt-5 border-top">
+        <div class="footer-div1 ">
+            <div>
+                <button class="logo-btn fs-3 fw-bold ">FRAIS</button>
+            </div>
+        </div>
+        <div class="footer-div2 ms-5">
+            <div class="d-flex w-100 h-50">
+                <div class="w-100 h-100 ">
+                    <ul>
+                        <li class="banner-tax fs-3 fw-normal list-group">SHOP</li>
+                        <li class="list-group "><a href="#candles-part"
+                                class="text-decoration-none text-dark text-muted">CANDLES</a></li>
+                        <li class="list-group"><a href="#soap-part"
+                                class="text-decoration-none text-dark text-muted">SOAPS</a>
+                        </li>
+                        <li class="list-group"><a href="#sale-part"
+                                class="text-decoration-none text-dark text-muted">SALE</a>
+                        </li>
+                        <li class="list-group"><a href="#sale-part"
+                                class="text-decoration-none text-dark text-muted">DIFT
+                                CARD</a></li>
+                    </ul>
+                </div>
+                <div class="w-100 h-100 ">
+                    <ul>
+                        <li class="banner-tax fs-3 fw-normal list-group">FRAIS</li>
+                        <li class="list-group "><a href="#" class="text-decoration-none text-dark text-muted">OUR
+                                STORY</a></li>
+                        <li class="list-group"><a href="./contact.html" class="text-decoration-none text-dark text-muted">CONTACT
+                                US</a></li>
+                        <li class="list-group"><a href="#" class="text-decoration-none text-dark text-muted">FAQ</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="d-flex w-100 h-50">
+                <div class="w-100 h-100 ">
+                    <ul>
+                        <li class="banner-tax fs-3 fw-normal list-group">HELP</li>
+                        <li class="list-group "><a href="#" class="text-decoration-none text-dark text-muted">TERMS &
+                                CONDITIONS</a></li>
+                        <li class="list-group"><a href="#" class="text-decoration-none text-dark text-muted">PRIVACY
+                                POLICY</a></li>
+                        <li class="list-group"><a href="#" class="text-decoration-none text-dark text-muted">SHIPPING &
+                                RETURNS</a></li>
+                    </ul>
+                </div>
+                <div class="w-100 h-100 ">
+                    <ul>
+                        <li class="banner-tax fs-3 fw-normal list-group">CONTACT US</li>
+                        <li class="list-group "><a href="#"
+                                class="text-decoration-none text-dark text-muted">123-456-7890</a></li>
+                        <li class="list-group"><a href="#"
+                                class="text-decoration-none text-dark text-muted">INFO@MYSITE.COM</a></li>
+                    </ul>
+
+                    <div class="ms-5 mt-5">
+                        <i class="fa-brands fa-facebook-f fs-5 pe-4"></i>
+                        <i class="fa-brands fa-instagram fs-5 pe-4"></i>
+                        <i class="fa-brands fa-pinterest-p fs-5"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+    <div class="nav-main text-center container-fluid pt-2">
+        <p>© 2035 by Frais. Powered and secured by Wix</p>
+    </div>
+    <!-----------------Footer end------------->
+
+
+    <!--JS attechment--->
+    <script src="/JS/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.8/slick.min.js"></script>
+    <script src="/JS/events.js"></script>
+    <script src="/JS/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

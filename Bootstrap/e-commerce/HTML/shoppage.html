@@ -1,0 +1,302 @@
+<html>
+
+<head>
+    <title>
+        Shop - FRAIS
+    </title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/CSS/style.css">
+
+    <!-- BT Css link -->
+    <link rel="stylesheet" href="/CSS/bootstrap.min.css">
+
+    <!-- slider css -->
+    <link rel="stylesheet" href="/CSS/slider.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.8/slick-theme.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.8/slick.min.css">
+    <!--font awesome  -->
+    <link rel="icon" href="/IMG/Favicone.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!----------------Navbar start------------------->
+    <div class="nav-main text-center container-fluid pt-2 ">
+        <p>FREE SHIPPING ON ORDERS OVER $50</p>
+    </div>
+    <!----------------Navbar end------------------->
+    <!----------------Header start----------------->
+    <div class="header-main d-flex flex-wrap justify-content-between align-items-center border-bottom">
+        <div>
+            <ul class="d-flex flex-wrap gap-4 ps-5">
+                <li><a href="./index.html" class="text-decoration-none text-dark">HOME</a></li>
+                <li><a href="./shoppage.html" class="text-decoration-none text-dark">SHOP</a></li>
+                <li><a href="./productdetail.html" class="text-decoration-none text-dark">PRODUCT</a></li>
+                <li><a href="./contact.html" class="text-decoration-none text-dark">CONTACT</a></li>
+            </ul>
+        </div>
+        <div>
+            <button class="logo-btn fs-3 fw-bold comman-fontcolor bg-transparent">FRAIS</button>
+        </div>
+        <div class="d-flex flex-wrap gap-3">
+            <div>
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="search" placeholder="Search..."
+                    class="bg-transparent ps-5 search-tag border-0 border-bottom border-dark">
+            </div>
+            <div>
+                <a href="" class="text-decoration-none d-flex flex-wrap gap-2 link-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+                    <i class="fa-regular fa-user  fs-3 rounded-circle"></i>
+                    <p class="fs-5">Log in</p>
+                </a>
+                <!-- login modal start -->
+                 <!-- Modal -->
+                <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false"
+                    tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h3 class="modal-title fs-5" id="staticBackdropLabel">Login With your details!</h3>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <div class="mb-3 row">
+                                    <label for="staticEmail" class="col-sm-2 col-form-label">Username</label>
+                                    <div class="col-sm-10">
+                                      <input type="text" readonly class="w-100 col-form-label border" id="staticEmail" placeholder="Enter username">
+                                    </div>
+                                  </div>
+                                  <div class="mb-3 row">
+                                    <label for="inputPassword" class="col-sm-2 col-form-label">Password</label>
+                                    <div class="col-sm-10">
+                                      <input type="password" class="form-control" id="inputPassword">
+                                    </div>
+                                  </div>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                <button type="button" class="btn btn-primary">Login</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- login modal end -->
+            </div>
+            <div class="pe-5">
+                <a href="./productdetail.html" class="link-dark link-opacity-75-hover"><i
+                        class="fa-solid fa-gift fs-3 pe-3"></i></a>
+                <a href="./cartpage.html" class="link-dark link-opacity-75-hover"><i
+                        class="fa-solid fa-bag-shopping fs-3"></i></a>
+            </div>
+        </div>
+    </div>
+    <!----------------Header end------------------->
+    <!----------------SideBar start---------------->
+    <div class="sidebar-main border-end">
+        <div class="m-5 ps-2 pt-3">
+            <p><a href="./index.html" class="link-dark text-decoration-none link-opacity-75-hover ">HOME</a> <i
+                    class="fa-solid fa-chevron-right"></i> ALL PRODUCTS</p>
+        </div>
+        <div class="ps-4">
+            <ul class="w-75">
+                <li class="list-group border-bottom border-dark border-opacity-50 fs-3 pb-3 mb-4">Browse By</li>
+                <li class="list-group pb-3"><a href="./shoppage.html" class="link-dark link-opacity-75-hover ">All
+                        Products</a></li>
+                <li class="list-group pb-3"><a href="./productdetail.html"
+                        class="link-dark link-opacity-75-hover link-underline-opacity-0 link-underline-opacity-75-hover">CANDLES</a>
+                </li>
+                <li class="list-group pb-3"><a href="./productdetail.html"
+                        class="link-dark link-opacity-75-hover link-underline-opacity-0 link-underline-opacity-75-hover">SOAPS</a>
+                </li>
+                <li class="list-group pb-3"><a href="./productdetail.html"
+                        class="link-dark link-opacity-75-hover link-underline-opacity-0 link-underline-opacity-75-hover">SALE</a>
+                </li>
+                <li class="list-group pb-3"><a href="./productdetail.html"
+                        class="link-dark link-opacity-75-hover link-underline-opacity-0 link-underline-opacity-75-hover">MOST
+                        POPULAR</a></li>
+
+            </ul>
+        </div>
+    </div>
+    <!----------------SideBar end---------------->
+    <!----------------Content Part start-------------->
+    <div class="content-main">
+        <h2 class="font-sarif banner-tax fw-bold ps-4 pt-5 mt-2">All Products</h2>
+        <p class="w-75 ps-4 text-dark text-muted ">Dear customers here is the some categories to our products that can
+            helps you to know our products better and its also helps you to choose something good according to your
+            choice. <span class="text-dark text-decoration-underline">Here is a only the detail about our categories if
+                you you want to buy anything of them so please click on their categorie name or icon.</span></p>
+        <!-- filter menu start-->
+        <div class="d-flex flex-wrap align-items-center justify-content-between me-5">
+            <p class="banner-tax ps-4 pt-4">Products </p>
+
+            <div class="dropdown ms-4 ">
+                <a class="btn dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Sort By: Filter
+                </a>
+
+                <ul class="dropdown-menu ">
+                    <li><a class="dropdown-item" href="#">Categories</a></li>
+                    <li><a class="dropdown-item" href="#">Price (Low to High)</a></li>
+                    <li><a class="dropdown-item" href="#">Price (High to Low)</a></li>
+                    <li><a class="dropdown-item" href="#">Name A - Z</a></li>
+                    <li><a class="dropdown-item" href="#">Name Z - A</a></li>
+
+                </ul>
+            </div>
+        </div>
+        <!-- filter menu end-->
+        <div class="d-flex flex-wrap justify-content-center">
+            <div class="text-center img-div1pro">
+                <img src="/IMG/SLIDER-1.webp" alt="" class="rounded-circle product-img m-3">
+                <button type="button" class="product-btn rounded-3 "><a href="./productdetail.html"
+                        class="text-decoration-none comman-fontcolor">Shop</a></button>
+            </div>
+            <div class="text-center img-div1pro">
+                <img src="/IMG/SLIDER-2.webp" alt="" class="rounded-circle product-img m-3">
+                <button type="button" class="product-btn rounded-3 "><a href="./productdetail.html"
+                        class="text-decoration-none comman-fontcolor">Shop</a></button>
+            </div>
+
+            <div class="text-center img-div1pro">
+                <img src="/IMG/SLIDER-3.webp" alt="" class="rounded-circle product-img m-3">
+                <button type="button" class="product-btn rounded-3 "><a href="./productdetail.html"
+                        class="text-decoration-none comman-fontcolor">Shop</a></button>
+            </div>
+
+            <div class="text-center img-div1pro">
+                <img src="/IMG/SLIDER-4.webp" alt="" class="rounded-circle product-img m-3">
+                <button type="button" class="product-btn rounded-3 "><a href="./productdetail.html"
+                        class="text-decoration-none comman-fontcolor">Shop</a></button>
+            </div>
+        </div>
+        <div class="d-flex flex-wrap justify-content-center">
+            <div class="text-center img-div1pro">
+                <img src="/IMG/SLIDER-5.webp" alt="" class="rounded-circle product-img m-3">
+                <button type="button" class="product-btn rounded-3 "><a href="./productdetail.html"
+                        class="text-decoration-none comman-fontcolor">Shop</a></button>
+            </div>
+            <div class="text-center img-div1pro">
+                <img src="/IMG/SLIDER-6.webp" alt="" class="rounded-circle product-img m-3">
+                <button type="button" class="product-btn rounded-3 "><a href="./productdetail.html"
+                        class="text-decoration-none comman-fontcolor">Shop</a></button>
+            </div>
+
+            <div class="text-center img-div1pro">
+                <img src="/IMG/SLIDER-7.webp" alt="" class="rounded-circle product-img m-3">
+                <button type="button" class="product-btn rounded-3 "><a href="./productdetail.html"
+                        class="text-decoration-none comman-fontcolor">Shop</a></button>
+            </div>
+
+            <div class="text-center img-div1pro">
+                <img src="/IMG/SLIDER-8.webpe.webp" alt="" class="rounded-circle product-img m-3">
+                <button type="button" class="product-btn rounded-3 "><a href="./productdetail.html"
+                        class="text-decoration-none comman-fontcolor">Shop</a></button>
+            </div>
+        </div>
+        <div class="d-flex flex-wrap justify-content-center">
+            <div class="text-center img-div1pro">
+                <img src="/IMG/IMG9.webp" alt="" class="rounded-circle product-img m-3">
+                <button type="button" class="product-btn rounded-3 "><a href="./productdetail.html"
+                        class="text-decoration-none comman-fontcolor">Shop</a></button>
+            </div>
+            <div class="text-center img-div1pro">
+                <img src="/IMG/IMG10.webp" alt="" class="rounded-circle product-img m-3">
+                <button type="button" class="product-btn rounded-3 "><a href="./productdetail.html"
+                        class="text-decoration-none comman-fontcolor">Shop</a></button>
+            </div>
+        </div>
+    </div>
+    <!----------------Content part end---------------->
+    <!-----------------footer start------------->
+    <div class="footer-main position-absolute productpage-footer bg-light">
+        <div class="d-flex flex-wrap justify-content-center pt-5  ">
+            <div class="footer-div1">
+                <div>
+                    <button class="logo-btn fs-3 fw-bold ">FRAIS</button>
+                </div>
+            </div>
+            <div class="footer-div2 ms-5">
+                <div class="d-flex w-100 h-50">
+                    <div class="w-100 h-100 ">
+                        <ul>
+                            <li class="banner-tax fs-3 fw-normal list-group">SHOP</li>
+                            <li class="list-group "><a href="./productdetail.html"
+                                    class="text-decoration-none text-dark text-muted">CANDLES</a></li>
+                            <li class="list-group"><a href="./productdetail.html"
+                                    class="text-decoration-none text-dark text-muted">SOAPS</a>
+                            </li>
+                            <li class="list-group"><a href="./productdetail.html"
+                                    class="text-decoration-none text-dark text-muted">SALE</a>
+                            </li>
+                            <li class="list-group"><a href="./productdetail.html"
+                                    class="text-decoration-none text-dark text-muted">DIFT
+                                    CARD</a></li>
+                        </ul>
+                    </div>
+                    <div class="w-100 h-100 ">
+                        <ul>
+                            <li class="banner-tax fs-3 fw-normal list-group">FRAIS</li>
+                            <li class="list-group "><a href="#" class="text-decoration-none text-dark text-muted">OUR
+                                    STORY</a></li>
+                            <li class="list-group"><a href="./contact.html" class="text-decoration-none text-dark text-muted">CONTACT
+                                    US</a></li>
+                            <li class="list-group"><a href="#" class="text-decoration-none text-dark text-muted">FAQ</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="d-flex w-100 h-50">
+                    <div class="w-100 h-100 ">
+                        <ul>
+                            <li class="banner-tax fs-3 fw-normal list-group">HELP</li>
+                            <li class="list-group "><a href="#" class="text-decoration-none text-dark text-muted">TERMS
+                                    &
+                                    CONDITIONS</a></li>
+                            <li class="list-group"><a href="#" class="text-decoration-none text-dark text-muted">PRIVACY
+                                    POLICY</a></li>
+                            <li class="list-group"><a href="#"
+                                    class="text-decoration-none text-dark text-muted">SHIPPING &
+                                    RETURNS</a></li>
+                        </ul>
+                    </div>
+                    <div class="w-100 h-100 ">
+                        <ul>
+                            <li class="banner-tax fs-3 fw-normal list-group">CONTACT US</li>
+                            <li class="list-group "><a href="#"
+                                    class="text-decoration-none text-dark text-muted">123-456-7890</a></li>
+                            <li class="list-group"><a href="#"
+                                    class="text-decoration-none text-dark text-muted">INFO@MYSITE.COM</a></li>
+                        </ul>
+
+                        <div class="ms-5 mt-5">
+                            <i class="fa-brands fa-facebook-f fs-5 pe-4"></i>
+                            <i class="fa-brands fa-instagram fs-5 pe-4"></i>
+                            <i class="fa-brands fa-pinterest-p fs-5"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="nav-main text-center container-fluid pt-2">
+            <p>© 2035 by Frais. Powered and secured by Wix</p>
+        </div>
+    </div>
+
+    <!-----------------Footer end------------->
+
+    <!--JS attechment--->
+    <script src="/JS/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.8/slick.min.js"></script>
+    <script src="/JS/events.js"></script>
+    <script src="/JS/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
